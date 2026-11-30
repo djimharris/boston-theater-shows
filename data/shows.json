@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:25:11.128909+00:00",
+  "generated_at": "2026-11-30T23:01:25.605999+00:00",
   "total_shows": 95,
   "shows": [
     {
@@ -75,7 +75,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-11-29",
+      "start_date": "2026-12-02",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -135,7 +135,7 @@
     {
       "title": "Adia & Clora Snatch Joy",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-11-29",
+      "start_date": "2026-12-01",
       "end_date": "2026-12-13",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
@@ -200,7 +200,7 @@
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-moth-grandslam/",
       "description": "The Moth — The Huntington Theatre, 264 Huntington Ave.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/1080x1080.png?resize=400%2C400&gravity",
-      "ticket_url": "https://secure.bostontheatrescene.com/31946/31947"
+      "ticket_url": ""
     },
     {
       "title": "The River Echoes",
@@ -700,7 +700,7 @@
       "show_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/",
       "description": "Inspired by the true stories of hidden heroes, this world-premiere rock opera fuels the ongoing fight for personal freedom. Now extended by popular demand!",
       "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/11/261025_1972-Dress-Production_Hawver-and-Hal_033-web.jpg?resize=16%2C10&gravity",
-      "ticket_url": ""
+      "ticket_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/#book"
     },
     {
       "title": "Life on Mars",
