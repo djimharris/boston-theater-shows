@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:26:14.388406+00:00",
+  "generated_at": "2026-12-03T12:10:59.938574+00:00",
   "total_shows": 95,
   "shows": [
     {
@@ -59,7 +59,7 @@
       "end_date": "2026-12-12",
       "show_url": "https://www.huntingtontheatre.org/whats-on/steve-way-make-another-wish/",
       "description": "",
-      "image_url": "https://images.huntingtontheatre.org/uploads/2026/11/SW-x-Make-Another-Wish-1080x1080-1-scaled.jpg?fit=1995%2C1596",
+      "image_url": "https://images.huntingtontheatre.org/uploads/2026/11/11.24.26-HT-Hosts-Steve-Way-x-Make-a-Wish-1080x10801-1-scaled.jpg?fit=1995%2C1596",
       "ticket_url": "https://bostontheatrescene.huntingtontheatre.org/32011/32012"
     },
     {
@@ -75,7 +75,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-02",
+      "start_date": "2026-12-03",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -135,7 +135,7 @@
     {
       "title": "Happy Birthday, Wanda June!",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-02",
+      "start_date": "2026-12-03",
       "end_date": "2026-12-06",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/",
       "description": "Deadword Theatre Co. — BCA Black Box Theatre, 539 Tremont St.",
@@ -145,7 +145,7 @@
     {
       "title": "Adia & Clora Snatch Joy",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-02",
+      "start_date": "2026-12-03",
       "end_date": "2026-12-13",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
@@ -189,7 +189,7 @@
       "end_date": "2026-12-12",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/steve-way-make-another-wish/",
       "description": "The Huntington Hosts — The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/11/SW-x-Make-Another-Wish-1080x10801-1-scaled.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/11/11.24.26-HT-Hosts-Steve-Way-x-Make-a-Wish-1080x10801-1-scaled.jpg?resize=400%2C400&gravity",
       "ticket_url": "https://secure.bostontheatrescene.com/32011/32012"
     },
     {
@@ -700,7 +700,7 @@
       "show_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/",
       "description": "Inspired by the true stories of hidden heroes, this world-premiere rock opera fuels the ongoing fight for personal freedom. Now extended by popular demand!",
       "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/11/261025_1972-Dress-Production_Hawver-and-Hal_033-web.jpg?resize=16%2C10&gravity",
-      "ticket_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/#book"
+      "ticket_url": ""
     },
     {
       "title": "Life on Mars",
