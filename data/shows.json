@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T18:35:07.120650+00:00",
-  "total_shows": 95,
+  "generated_at": "2026-12-05T18:32:51.233262+00:00",
+  "total_shows": 89,
   "shows": [
     {
       "title": "Adia & Clora Snatch Joy",
@@ -73,86 +73,6 @@
       "ticket_url": "https://www.huntingtontheatre.org/whats-on/north-by-northwest/#performance-picker"
     },
     {
-      "title": "Peter Pan Goes Wrong",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-31",
-      "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
-      "description": "Magic and mayhem arrive this holiday season.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "The Mirror Crack’d",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2027-02-05",
-      "end_date": "2027-02-28",
-      "show_url": "https://www.lyricstage.com/production/agatha-christies-the-mirror-crackd/",
-      "description": "Hollywood meets English countryside. A murder mystery written in the stars.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "King James",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2027-03-19",
-      "end_date": "2027-04-11",
-      "show_url": "https://www.lyricstage.com/production/king-james/",
-      "description": "Friendship can be a full-court press.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "Les Misérables",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2027-04-30",
-      "end_date": "2027-06-20",
-      "show_url": "https://www.lyricstage.com/production/les-miserables/",
-      "description": "Forever Revolutionary.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "King James",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2026-04-01",
-      "end_date": "2026-04-01",
-      "show_url": "https://www.lyricstage.com/production/king-james/",
-      "description": "Friendship can be a full-court press.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "Les Misérables",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2026-05-01",
-      "end_date": "2026-05-01",
-      "show_url": "https://www.lyricstage.com/production/les-miserables/",
-      "description": "Forever Revolutionary.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
-      "title": "Happy Birthday, Wanda June!",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/",
-      "description": "Deadword Theatre Co. — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2025/04/BTS-thumbnail.png?resize=400%2C400&gravity",
-      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/#performance-picker"
-    },
-    {
-      "title": "Adia & Clora Snatch Joy",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-13",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
-      "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
-      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
-    },
-    {
       "title": "The Extraordinary Nutcracker",
       "theater_name": "Boston Theatre Scene",
       "start_date": "2026-12-05",
@@ -160,7 +80,27 @@
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-extraordinary-nutcracker/",
       "description": "United Dance Company — The Roberts Studio Theatre, 527 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/UDC_NUT26_Square.jpg?resize=400%2C400&gravity",
-      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/the-extraordinary-nutcracker/#performance-picker"
+      "ticket_url": ""
+    },
+    {
+      "title": "Adia & Clora Snatch Joy",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-13",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
+      "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
+    },
+    {
+      "title": "Happy Birthday, Wanda June!",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/",
+      "description": "Deadword Theatre Co. — BCA Black Box Theatre, 539 Tremont St.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2025/04/BTS-thumbnail.png?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/#performance-picker"
     },
     {
       "title": "Happy Hunger Games!",
@@ -700,7 +640,7 @@
       "show_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/",
       "description": "Inspired by the true stories of hidden heroes, this world-premiere rock opera fuels the ongoing fight for personal freedom. Now extended by popular demand!",
       "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/11/261025_1972-Dress-Production_Hawver-and-Hal_033-web.jpg?resize=16%2C10&gravity",
-      "ticket_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/#book"
+      "ticket_url": ""
     },
     {
       "title": "Life on Mars",
@@ -763,16 +703,6 @@
       "ticket_url": ""
     },
     {
-      "title": "Annie",
-      "theater_name": "Footlight Club",
-      "start_date": "2026-10-31",
-      "end_date": "2026-11-14",
-      "show_url": "https://www.footlight.org/blog/2026/annie",
-      "description": "Book by Thomas MeehanMusic by Charles StrouseLyrics by Martin CharninBased on Little Orphan Annie by permission of The Media Tribune Services, Inc.Synopsis: Annie is a heartwarming, family-friendly...",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/57a79c146b8f5b05fd6a993c/1502057096974-SLXHTLQB65HO9GVLJ87X/86.jpg",
-      "ticket_url": ""
-    },
-    {
       "title": "A Raisin in the Sun",
       "theater_name": "Footlight Club",
       "start_date": "2027-02-06",
@@ -799,6 +729,16 @@
       "end_date": "2026-09-19",
       "show_url": "https://www.footlight.org/blog/2026/the-minutes",
       "description": "Synopsis: The Minutes is a sharp, fast-paced comedy by Tracy Letts that turns a routine small-town city council meeting into a hilarious display of political absurdity, as hidden agendas clash and...",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/57a79c146b8f5b05fd6a993c/1502057096974-SLXHTLQB65HO9GVLJ87X/86.jpg",
+      "ticket_url": ""
+    },
+    {
+      "title": "Annie",
+      "theater_name": "Footlight Club",
+      "start_date": "2026-10-31",
+      "end_date": "2026-11-14",
+      "show_url": "https://www.footlight.org/blog/2026/annie",
+      "description": "Book by Thomas MeehanMusic by Charles StrouseLyrics by Martin CharninBased on Little Orphan Annie by permission of The Media Tribune Services, Inc.Synopsis: Annie is a heartwarming, family-friendly...",
       "image_url": "https://images.squarespace-cdn.com/content/v1/57a79c146b8f5b05fd6a993c/1502057096974-SLXHTLQB65HO9GVLJ87X/86.jpg",
       "ticket_url": ""
     },
