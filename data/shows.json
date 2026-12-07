@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T18:25:35.749464+00:00",
-  "total_shows": 89,
+  "generated_at": "2026-12-07T23:28:40.644956+00:00",
+  "total_shows": 93,
   "shows": [
     {
       "title": "Adia & Clora Snatch Joy",
@@ -73,34 +73,74 @@
       "ticket_url": "https://www.huntingtontheatre.org/whats-on/north-by-northwest/#performance-picker"
     },
     {
-      "title": "The Extraordinary Nutcracker",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-extraordinary-nutcracker/",
-      "description": "United Dance Company — The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/UDC_NUT26_Square.jpg?resize=400%2C400&gravity",
+      "title": "Peter Pan Goes Wrong",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-31",
+      "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
+      "description": "Magic and mayhem arrive this holiday season.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+      "ticket_url": ""
+    },
+    {
+      "title": "The Mirror Crack’d",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-28",
+      "show_url": "https://www.lyricstage.com/production/agatha-christies-the-mirror-crackd/",
+      "description": "Hollywood meets English countryside. A murder mystery written in the stars.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+      "ticket_url": ""
+    },
+    {
+      "title": "King James",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2027-03-19",
+      "end_date": "2027-04-11",
+      "show_url": "https://www.lyricstage.com/production/king-james/",
+      "description": "Friendship can be a full-court press.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+      "ticket_url": ""
+    },
+    {
+      "title": "Les Misérables",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2027-04-30",
+      "end_date": "2027-06-20",
+      "show_url": "https://www.lyricstage.com/production/les-miserables/",
+      "description": "Forever Revolutionary.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+      "ticket_url": ""
+    },
+    {
+      "title": "King James",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2026-04-01",
+      "end_date": "2026-04-01",
+      "show_url": "https://www.lyricstage.com/production/king-james/",
+      "description": "Friendship can be a full-court press.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+      "ticket_url": ""
+    },
+    {
+      "title": "Les Misérables",
+      "theater_name": "Lyric Stage Company",
+      "start_date": "2026-05-01",
+      "end_date": "2026-05-01",
+      "show_url": "https://www.lyricstage.com/production/les-miserables/",
+      "description": "Forever Revolutionary.",
+      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
       "ticket_url": ""
     },
     {
       "title": "Adia & Clora Snatch Joy",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-06",
+      "start_date": "2026-12-08",
       "end_date": "2026-12-13",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
-    },
-    {
-      "title": "Happy Birthday, Wanda June!",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/happy-birthday-wanda-june/",
-      "description": "Deadword Theatre Co. — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2025/04/BTS-thumbnail.png?resize=400%2C400&gravity",
-      "ticket_url": "https://secure.bostontheatrescene.com/31886/31892"
     },
     {
       "title": "Happy Hunger Games!",
@@ -199,8 +239,18 @@
       "end_date": "2027-02-20",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/little-bear-ridge-road/",
       "description": "The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/05/LBRR1.webp?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/2.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/little-bear-ridge-road/#performance-picker"
+    },
+    {
+      "title": "Carlos Sanchez (En Español)",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/carlos-sanchez-en-espanol/",
+      "description": "Adelante Management Group — The Wimberly Theatre, 527 Tremont St.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Carlos.png?resize=400%2C400&gravity",
+      "ticket_url": "https://secure.bostontheatrescene.com/32024/32025"
     },
     {
       "title": "Meet the Cartozians",
@@ -249,7 +299,7 @@
       "end_date": "2027-05-29",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/by-any-other-name/",
       "description": "The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/05/BAON1-CC.webp?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/3.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/by-any-other-name/#performance-picker"
     },
     {
@@ -630,16 +680,6 @@
       "show_url": "https://www.bostonplaywrights.org",
       "description": "The 29th annual Boston Theater Marathon (BTM) returns at a new time in a new, bigger venue!",
       "image_url": "https://images.squarespace-cdn.com/content/v1/6661f6c2ef73ab43f598769b/76d0ca48-65fa-405e-b46b-7776a3a76398/BTM_target.png",
-      "ticket_url": ""
-    },
-    {
-      "title": "1972",
-      "theater_name": "American Repertory Theater",
-      "start_date": "2026-10-27",
-      "end_date": "2026-12-06",
-      "show_url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/",
-      "description": "Inspired by the true stories of hidden heroes, this world-premiere rock opera fuels the ongoing fight for personal freedom. Now extended by popular demand!",
-      "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/11/261025_1972-Dress-Production_Hawver-and-Hal_033-web.jpg?resize=16%2C10&gravity",
       "ticket_url": ""
     },
     {
