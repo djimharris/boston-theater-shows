@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T23:28:40.646793+00:00",
+  "last_run": "2026-12-08T21:39:49.419426+00:00",
   "total_sites": 11,
   "successful": 11,
   "failed": 0,
@@ -21,16 +21,16 @@
       "url": "https://www.huntingtontheatre.org/plays-and-events/",
       "success": true,
       "shows_found": 7,
-      "timestamp": "2026-12-07T23:28:24.756728+00:00",
+      "timestamp": "2026-12-08T21:39:34.636567+00:00",
       "error_message": "",
-      "duration_seconds": 0.39
+      "duration_seconds": 1.39
     },
     {
       "theater_name": "Lyric Stage Company",
       "url": "https://www.lyricstage.com/whats-on/",
       "success": true,
       "shows_found": 6,
-      "timestamp": "2026-12-07T23:28:25.151761+00:00",
+      "timestamp": "2026-12-08T21:39:36.028910+00:00",
       "error_message": "",
       "duration_seconds": 0.32
     },
@@ -39,16 +39,16 @@
       "url": "https://www.bostontheatrescene.com/shows-and-events/",
       "success": true,
       "shows_found": 18,
-      "timestamp": "2026-12-07T23:28:25.477160+00:00",
+      "timestamp": "2026-12-08T21:39:36.348740+00:00",
       "error_message": "",
-      "duration_seconds": 1.37
+      "duration_seconds": 2.19
     },
     {
       "theater_name": "Emerson Colonial Theatre",
       "url": "https://emersontheatres.org/",
       "success": true,
       "shows_found": 19,
-      "timestamp": "2026-12-07T23:28:26.849835+00:00",
+      "timestamp": "2026-12-08T21:39:38.537631+00:00",
       "error_message": "",
       "duration_seconds": 0.16
     },
@@ -57,63 +57,63 @@
       "url": "https://www.centralsquaretheater.org/shows-events/",
       "success": true,
       "shows_found": 0,
-      "timestamp": "2026-12-07T23:28:27.006033+00:00",
+      "timestamp": "2026-12-08T21:39:38.699560+00:00",
       "error_message": "",
-      "duration_seconds": 5.72
+      "duration_seconds": 0.65
     },
     {
       "theater_name": "SpeakEasy Stage Company",
       "url": "https://speakeasystage.com/shows/",
       "success": true,
       "shows_found": 12,
-      "timestamp": "2026-12-07T23:28:32.722720+00:00",
+      "timestamp": "2026-12-08T21:39:39.355512+00:00",
       "error_message": "",
-      "duration_seconds": 0.28
+      "duration_seconds": 1.35
     },
     {
       "theater_name": "Boston Playwrights' Theatre",
       "url": "https://www.bostonplaywrights.org",
       "success": true,
       "shows_found": 6,
-      "timestamp": "2026-12-07T23:28:33.006337+00:00",
+      "timestamp": "2026-12-08T21:39:40.708455+00:00",
       "error_message": "",
-      "duration_seconds": 1.28
+      "duration_seconds": 1.6
     },
     {
       "theater_name": "American Repertory Theater",
       "url": "https://americanrepertorytheater.org/shows-events/",
       "success": true,
       "shows_found": 1,
-      "timestamp": "2026-12-07T23:28:34.284086+00:00",
+      "timestamp": "2026-12-08T21:39:42.313727+00:00",
       "error_message": "",
-      "duration_seconds": 0.22
+      "duration_seconds": 0.83
     },
     {
       "theater_name": "Apollinaire Theatre Company",
       "url": "https://www.apollinairetheatre.com/productions/season.php",
       "success": true,
       "shows_found": 2,
-      "timestamp": "2026-12-07T23:28:34.506181+00:00",
+      "timestamp": "2026-12-08T21:39:43.140286+00:00",
       "error_message": "",
-      "duration_seconds": 0.37
+      "duration_seconds": 0.44
     },
     {
       "theater_name": "Wheelock Family Theatre",
       "url": "https://www.wheelockfamilytheatre.org/performances/now-playing/",
       "success": true,
       "shows_found": 3,
-      "timestamp": "2026-12-07T23:28:34.873778+00:00",
+      "timestamp": "2026-12-08T21:39:43.584454+00:00",
       "error_message": "",
-      "duration_seconds": 1.12
+      "duration_seconds": 0.82
     },
     {
       "theater_name": "Footlight Club",
       "url": "https://www.footlight.org/shows",
       "success": true,
       "shows_found": 4,
-      "timestamp": "2026-12-07T23:28:35.998685+00:00",
+      "timestamp": "2026-12-08T21:39:44.406588+00:00",
       "error_message": "",
-      "duration_seconds": 4.65
+      "duration_seconds": 5.01
     }
   ]
 }
