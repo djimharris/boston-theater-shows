@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:28:59.680376+00:00",
-  "total_shows": 91,
+  "generated_at": "2026-12-11T02:58:27.843756+00:00",
+  "total_shows": 90,
   "shows": [
     {
       "title": "Adia & Clora Snatch Joy",
@@ -65,7 +65,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-09",
+      "start_date": "2026-12-10",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -123,16 +123,6 @@
       "ticket_url": ""
     },
     {
-      "title": "Adia & Clora Snatch Joy",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-13",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
-      "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
-      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
-    },
-    {
       "title": "Girl Crime",
       "theater_name": "Boston Theatre Scene",
       "start_date": "2026-12-11",
@@ -141,6 +131,16 @@
       "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/GIRL-CRIME-SQUARE-Dec.-2026-v2.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/#performance-picker"
+    },
+    {
+      "title": "Adia & Clora Snatch Joy",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
+      "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
     },
     {
       "title": "Steve Way: Make Another Wish",
@@ -160,7 +160,7 @@
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-moth-grandslam/",
       "description": "The Moth — The Huntington Theatre, 264 Huntington Ave.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/1080x1080.png?resize=400%2C400&gravity",
-      "ticket_url": ""
+      "ticket_url": "https://secure.bostontheatrescene.com/31946/31947"
     },
     {
       "title": "The River Echoes",
@@ -291,16 +291,6 @@
       "description": "The French Theater Project — The Wimberly Theatre, 527 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Maupassant-900x900-Box-Office-Image.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/maupassant-octave-et-moi/#performance-picker"
-    },
-    {
-      "title": "THREE SISTERS",
-      "theater_name": "Emerson Colonial Theatre",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-05",
-      "show_url": "https://emersontheatres.org/event/three-sisters/",
-      "description": "Emerson Stage Presents: THREE SISTERS By Anton ChekhovTranslation by Paul SchmidtDirected by Craig Mathers Transplanted from their beloved Moscow to a provincial Russian town, three sisters –...",
-      "image_url": "https://emersontheatres.org/wp-content/uploads/sites/2/2026/09/EmStage-THREE_SISTERS-700x510-1.jpg",
-      "ticket_url": ""
     },
     {
       "title": "Black Nativity by Langston Hughes",
@@ -668,7 +658,7 @@
       "start_date": "2027-05-18",
       "end_date": "2027-07-03",
       "show_url": "https://americanrepertorytheater.org/shows-events/life-on-mars/",
-      "description": "A space oddity with the music and lyrics of David Bowie and directed by Diane Paulus. By special arrangement with the David Bowie Estate, Unigram, and Warner Music Group.",
+      "description": "A fantastical fever dream inspired by David Bowie’s singular theatricality, boundless imagination, and spirit of reinvention.",
       "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/04/2627-LifeonMars-Web-Card1.jpg?resize=16%2C10&gravity",
       "ticket_url": "https://americanrepertorytheater.org/shows-events/life-on-mars/#book"
     },
