@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:58:27.843756+00:00",
+  "generated_at": "2026-12-12T02:58:47.879139+00:00",
   "total_shows": 90,
   "shows": [
     {
@@ -65,7 +65,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-10",
+      "start_date": "2026-12-11",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -123,24 +123,24 @@
       "ticket_url": ""
     },
     {
-      "title": "Girl Crime",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-20",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/",
-      "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/GIRL-CRIME-SQUARE-Dec.-2026-v2.png?resize=400%2C400&gravity",
-      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/#performance-picker"
-    },
-    {
       "title": "Adia & Clora Snatch Joy",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-11",
+      "start_date": "2026-12-12",
       "end_date": "2026-12-13",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/02/Updated-AC_1080-x-1080.jpg?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/adia-and-clora/#performance-picker"
+    },
+    {
+      "title": "Girl Crime",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-20",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/",
+      "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/GIRL-CRIME-SQUARE-Dec.-2026-v2.png?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/#performance-picker"
     },
     {
       "title": "Steve Way: Make Another Wish",
@@ -160,7 +160,7 @@
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-moth-grandslam/",
       "description": "The Moth — The Huntington Theatre, 264 Huntington Ave.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/1080x1080.png?resize=400%2C400&gravity",
-      "ticket_url": "https://secure.bostontheatrescene.com/31946/31947"
+      "ticket_url": ""
     },
     {
       "title": "The River Echoes",
