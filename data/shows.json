@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T01:29:45.633088+00:00",
-  "total_shows": 86,
+  "generated_at": "2026-12-15T07:13:05.968848+00:00",
+  "total_shows": 87,
   "shows": [
     {
       "title": "Meet the Cartozians",
@@ -33,6 +33,16 @@
       "ticket_url": "https://www.huntingtontheatre.org/whats-on/unorthodox/#performance-picker"
     },
     {
+      "title": "Adia & Clora Snatch Joy",
+      "theater_name": "Huntington Theatre",
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-13",
+      "show_url": "https://www.huntingtontheatre.org/whats-on/adia-clora-snatch-joy/",
+      "description": "",
+      "image_url": "https://images.huntingtontheatre.org/uploads/2026/04/Updated-AC_1995-x-1250-web.jpg?fit=1995%2C1596",
+      "ticket_url": "https://bostontheatrescene.huntingtontheatre.org/32026/32027"
+    },
+    {
       "title": "North By Northwest",
       "theater_name": "Huntington Theatre",
       "start_date": "2027-01-21",
@@ -45,7 +55,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-13",
+      "start_date": "2026-12-16",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -105,7 +115,7 @@
     {
       "title": "Girl Crime",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-14",
+      "start_date": "2026-12-18",
       "end_date": "2026-12-20",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/",
       "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
