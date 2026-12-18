@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T16:10:52.912631+00:00",
-  "total_shows": 90,
+  "generated_at": "2026-12-18T16:00:22.398493+00:00",
+  "total_shows": 87,
   "shows": [
     {
       "title": "Meet the Cartozians",
@@ -55,7 +55,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-17",
+      "start_date": "2026-12-18",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -681,36 +681,6 @@
       "description": "",
       "image_url": "",
       "ticket_url": "https://ci.ovationtix.com/34707/production/1293465"
-    },
-    {
-      "title": "Leonardo! A Wonderful Show about a Terrible Monster",
-      "theater_name": "Wheelock Family Theatre",
-      "start_date": "2025-10-09",
-      "end_date": "2025-10-19",
-      "show_url": "https://www.wheelockfamilytheatre.org/performances/current-season/leonardo/",
-      "description": "Leonardo is a terrible monster. He tries so hard to be scary, but he just… isn’t. Then Leonardo finds Sam, the most scaredy-cat kid in the world. Will Leonardo finally get to scare the tuna salad...",
-      "image_url": "",
-      "ticket_url": ""
-    },
-    {
-      "title": "Annie",
-      "theater_name": "Wheelock Family Theatre",
-      "start_date": "2025-11-21",
-      "end_date": "2025-12-21",
-      "show_url": "https://www.wheelockfamilytheatre.org/performances/current-season/annie/",
-      "description": "Set in 1930s New York City during the Great Depression, Annie is the heartwarming story of a young orphan girl with unwavering optimism and a belief that brighter days are always ahead. Living...",
-      "image_url": "",
-      "ticket_url": ""
-    },
-    {
-      "title": "Charlotte’s Web",
-      "theater_name": "Wheelock Family Theatre",
-      "start_date": "2026-04-01",
-      "end_date": "2026-04-26",
-      "show_url": "https://www.wheelockfamilytheatre.org/performances/now-playing/",
-      "description": "",
-      "image_url": "",
-      "ticket_url": ""
     },
     {
       "title": "A Raisin in the Sun",
