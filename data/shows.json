@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:00:22.398493+00:00",
-  "total_shows": 87,
+  "generated_at": "2026-12-19T15:16:52.272035+00:00",
+  "total_shows": 89,
   "shows": [
     {
       "title": "Meet the Cartozians",
@@ -55,7 +55,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -115,22 +115,12 @@
     {
       "title": "Girl Crime",
       "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": "2026-12-20",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/",
       "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/GIRL-CRIME-SQUARE-Dec.-2026-v2.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/#performance-picker"
-    },
-    {
-      "title": "The Moth GrandSLAM",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-moth-grandslam/",
-      "description": "The Moth — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/1080x1080.png?resize=400%2C400&gravity",
-      "ticket_url": ""
     },
     {
       "title": "The River Echoes",
@@ -193,6 +183,16 @@
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/little-bear-ridge-road/#performance-picker"
     },
     {
+      "title": "POTUS, Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-06",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/potus/",
+      "description": "Reclaiming the Stage — BCA Black Box Theatre, 539 Tremont St.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2025/04/BTS-thumbnail.png?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/potus/#performance-picker"
+    },
+    {
       "title": "Carlos Sanchez (En Español)",
       "theater_name": "Boston Theatre Scene",
       "start_date": "2027-02-06",
@@ -201,6 +201,16 @@
       "description": "Adelante Management Group — The Wimberly Theatre, 527 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Carlos.png?resize=400%2C400&gravity",
       "ticket_url": "https://secure.bostontheatrescene.com/32024/32025"
+    },
+    {
+      "title": "Chris and Kyle Massey Unfiltered Stand-Up",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/chris-and-kyle-massey-stand-up/",
+      "description": "The Maso Studio, 264 Huntington Ave.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/15527187-7D0B-4DAF-9AE2-7EB153D0E09D-scaled.jpeg?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/chris-and-kyle-massey-stand-up/#performance-picker"
     },
     {
       "title": "Meet the Cartozians",
@@ -261,6 +271,16 @@
       "description": "The Hive Theatre Company",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/SpringAwakeningWebsiteImage900x900.png?resize=400%2C400&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/spring-awakening-the-musical/#performance-picker"
+    },
+    {
+      "title": "CALIFORNIA SUITE",
+      "theater_name": "Boston Theatre Scene",
+      "start_date": "2027-04-22",
+      "end_date": "2027-05-02",
+      "show_url": "https://www.bostontheatrescene.com/shows-and-events/california-suite/",
+      "description": "Theater UnCorked — BCA Black Box Theatre, 539 Tremont St.",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/FINAL-CS-BCA-900X900-TICKETING-ART.png?resize=400%2C400&gravity",
+      "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/california-suite/#performance-picker"
     },
     {
       "title": "Unorthodox",
