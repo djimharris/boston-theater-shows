@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:29:58.191589+00:00",
+  "generated_at": "2026-12-21T19:37:51.651603+00:00",
   "total_shows": 87,
   "shows": [
     {
@@ -55,7 +55,7 @@
     {
       "title": "Peter Pan Goes Wrong",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-20",
+      "start_date": "2026-12-22",
       "end_date": "2026-12-31",
       "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
       "description": "Magic and mayhem arrive this holiday season.",
@@ -113,33 +113,13 @@
       "ticket_url": ""
     },
     {
-      "title": "Girl Crime",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/girl-crime/",
-      "description": "The Dining Table Collective — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/GIRL-CRIME-SQUARE-Dec.-2026-v2.png?resize=400%2C400&gravity",
-      "ticket_url": "https://secure.bostontheatrescene.com/31936/31943"
-    },
-    {
-      "title": "The River Echoes",
-      "theater_name": "Boston Theatre Scene",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-river-echoes/",
-      "description": "Kaaya Vritti — BCA Plaza Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/09/image-for-BTS.png?resize=400%2C400&gravity",
-      "ticket_url": "https://secure.bostontheatrescene.com/31931/31933"
-    },
-    {
       "title": "Autocrat",
       "theater_name": "Boston Theatre Scene",
       "start_date": "2027-01-07",
       "end_date": "2027-01-30",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/autocrat/",
       "description": "Cody Sullivan — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Autocrat-Poster_900x900.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Autocrat-Poster_900x900.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/autocrat/#performance-picker"
     },
     {
@@ -149,7 +129,7 @@
       "end_date": "2027-01-23",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/librarylion/",
       "description": "Adam Theater — The Wimberly Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2025/08/900x900.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2025/08/900x900.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/librarylion/#performance-picker"
     },
     {
@@ -159,7 +139,7 @@
       "end_date": "2027-01-17",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/antigone-des-supermarches/",
       "description": "The French Theater Project — The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Antigone-900x900-Box-Office-Image.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Antigone-900x900-Box-Office-Image.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/antigone-des-supermarches/#performance-picker"
     },
     {
@@ -169,7 +149,7 @@
       "end_date": "2027-02-07",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/north-by-northwest/",
       "description": "Huntington Selects — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/05/10.15.26-North-x-NW-Social_Square.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/05/10.15.26-North-x-NW-Social_Square.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/north-by-northwest/#performance-picker"
     },
     {
@@ -179,7 +159,7 @@
       "end_date": "2027-02-20",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/little-bear-ridge-road/",
       "description": "The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/2.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/2.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/little-bear-ridge-road/#performance-picker"
     },
     {
@@ -189,7 +169,7 @@
       "end_date": "2027-02-06",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/potus/",
       "description": "Reclaiming the Stage — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2025/04/BTS-thumbnail.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/8bf7b3db-56f4-4b09-a7bf-8cc5489b1e83.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/potus/#performance-picker"
     },
     {
@@ -199,7 +179,7 @@
       "end_date": "2027-02-06",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/carlos-sanchez-en-espanol/",
       "description": "Adelante Management Group — The Wimberly Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Carlos.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Carlos.png?resize=600%2C600&gravity",
       "ticket_url": "https://secure.bostontheatrescene.com/32024/32025"
     },
     {
@@ -209,7 +189,7 @@
       "end_date": "2027-02-13",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/chris-and-kyle-massey-stand-up/",
       "description": "The Maso Studio, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/15527187-7D0B-4DAF-9AE2-7EB153D0E09D-scaled.jpeg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/15527187-7D0B-4DAF-9AE2-7EB153D0E09D-scaled.jpeg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/chris-and-kyle-massey-stand-up/#performance-picker"
     },
     {
@@ -219,7 +199,7 @@
       "end_date": "2027-03-21",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/cartozians/",
       "description": "The Huntington — The Calderwood Pavilion, 527 Tremont St. The Wimberly Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/Updated-7.15.26-TheHuntington_26-27-Season-MTC.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/Updated-7.15.26-TheHuntington_26-27-Season-MTC.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/cartozians/#performance-picker"
     },
     {
@@ -229,7 +209,7 @@
       "end_date": "2027-03-07",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/andrew-lippas-the-wild-party/",
       "description": "The Treehouse Collective — BCA Plaza Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Treehouse-Wild-Party-900x900-ArtsBoston-v2.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Treehouse-Wild-Party-900x900-ArtsBoston-v2.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/andrew-lippas-the-wild-party/#performance-picker"
     },
     {
@@ -239,7 +219,7 @@
       "end_date": "2027-02-28",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/choose-celebrate/",
       "description": "Fork & Shoe Theatre Cooperative — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Choose-Celebrate-BTS.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/Choose-Celebrate-BTS.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/choose-celebrate/#performance-picker"
     },
     {
@@ -249,7 +229,7 @@
       "end_date": "2027-03-07",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/hamlet/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/TheHuntington_26-27-Season-Hamlet.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/TheHuntington_26-27-Season-Hamlet.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/hamlet/#performance-picker"
     },
     {
@@ -259,7 +239,7 @@
       "end_date": "2027-04-03",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/the-flood/",
       "description": "Adam Theater — The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/07/The-Flood-1080x1080-1.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/07/The-Flood-1080x1080-1.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/the-flood/#performance-picker"
     },
     {
@@ -269,7 +249,7 @@
       "end_date": "2027-04-25",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/spring-awakening-the-musical/",
       "description": "The Hive Theatre Company",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/SpringAwakeningWebsiteImage900x900.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/SpringAwakeningWebsiteImage900x900.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/spring-awakening-the-musical/#performance-picker"
     },
     {
@@ -279,7 +259,7 @@
       "end_date": "2027-05-02",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/california-suite/",
       "description": "Theater UnCorked — BCA Black Box Theatre, 539 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/FINAL-CS-BCA-900X900-TICKETING-ART.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/12/FINAL-CS-BCA-900X900-TICKETING-ART.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/california-suite/#performance-picker"
     },
     {
@@ -289,7 +269,7 @@
       "end_date": "2027-06-06",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/unorthodox/",
       "description": "The Huntington — The Huntington Theatre, 264 Huntington Ave.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/TheHuntington_26-27-Season-_IG2_UnOrthodox-scaled.jpg?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/03/TheHuntington_26-27-Season-_IG2_UnOrthodox-scaled.jpg?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/unorthodox/#performance-picker"
     },
     {
@@ -299,7 +279,7 @@
       "end_date": "2027-05-29",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/by-any-other-name/",
       "description": "The Roberts Studio Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/3.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/04/3.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/by-any-other-name/#performance-picker"
     },
     {
@@ -309,7 +289,7 @@
       "end_date": "2027-05-09",
       "show_url": "https://www.bostontheatrescene.com/shows-and-events/maupassant-octave-et-moi/",
       "description": "The French Theater Project — The Wimberly Theatre, 527 Tremont St.",
-      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Maupassant-900x900-Box-Office-Image.png?resize=400%2C400&gravity",
+      "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Maupassant-900x900-Box-Office-Image.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/maupassant-octave-et-moi/#performance-picker"
     },
     {
@@ -681,6 +661,26 @@
       "description": "A fantastical fever dream inspired by David Bowie’s singular theatricality, boundless imagination, and spirit of reinvention.",
       "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/04/2627-LifeonMars-Web-Card1.jpg?resize=16%2C10&gravity",
       "ticket_url": "https://americanrepertorytheater.org/shows-events/life-on-mars/#book"
+    },
+    {
+      "title": "KING PHILLIPS HEAD IS STILL ON THAT PIKE DOWN THE ROAD",
+      "theater_name": "Apollinaire Theatre Company",
+      "start_date": "2027-02-12",
+      "end_date": "2027-03-14",
+      "show_url": "https://www.apollinairetheatre.com/productions/season.php",
+      "description": "",
+      "image_url": "",
+      "ticket_url": "https://ci.ovationtix.com/34707/production/1293464"
+    },
+    {
+      "title": "THE CHERRY ORCHARD",
+      "theater_name": "Apollinaire Theatre Company",
+      "start_date": "2027-04-09",
+      "end_date": "2027-05-09",
+      "show_url": "https://www.apollinairetheatre.com/productions/season.php",
+      "description": "",
+      "image_url": "",
+      "ticket_url": "https://ci.ovationtix.com/34707/production/1293465"
     },
     {
       "title": "A Raisin in the Sun",
