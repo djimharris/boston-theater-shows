@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T16:57:58.290645+00:00",
+  "last_run": "2026-12-24T16:57:13.621308+00:00",
   "total_sites": 11,
   "successful": 11,
   "failed": 0,
@@ -21,99 +21,99 @@
       "url": "https://www.huntingtontheatre.org/plays-and-events/",
       "success": true,
       "shows_found": 5,
-      "timestamp": "2026-12-23T16:57:45.592482+00:00",
+      "timestamp": "2026-12-24T16:56:59.549766+00:00",
       "error_message": "",
-      "duration_seconds": 1.14
+      "duration_seconds": 1.44
     },
     {
       "theater_name": "Lyric Stage Company",
       "url": "https://www.lyricstage.com/whats-on/",
       "success": true,
       "shows_found": 6,
-      "timestamp": "2026-12-23T16:57:46.737337+00:00",
+      "timestamp": "2026-12-24T16:57:00.989185+00:00",
       "error_message": "",
-      "duration_seconds": 0.39
+      "duration_seconds": 0.32
     },
     {
       "theater_name": "Boston Theatre Scene",
       "url": "https://www.bostontheatrescene.com/shows-and-events/",
       "success": true,
       "shows_found": 18,
-      "timestamp": "2026-12-23T16:57:47.130547+00:00",
+      "timestamp": "2026-12-24T16:57:01.313463+00:00",
       "error_message": "",
-      "duration_seconds": 2.23
+      "duration_seconds": 2.62
     },
     {
       "theater_name": "Emerson Colonial Theatre",
       "url": "https://emersontheatres.org/",
       "success": true,
-      "shows_found": 18,
-      "timestamp": "2026-12-23T16:57:49.358219+00:00",
+      "shows_found": 16,
+      "timestamp": "2026-12-24T16:57:03.933033+00:00",
       "error_message": "",
-      "duration_seconds": 0.15
+      "duration_seconds": 0.18
     },
     {
       "theater_name": "Central Square Theater",
       "url": "https://www.centralsquaretheater.org/shows-events/",
       "success": true,
       "shows_found": 0,
-      "timestamp": "2026-12-23T16:57:49.511336+00:00",
+      "timestamp": "2026-12-24T16:57:04.116882+00:00",
       "error_message": "",
-      "duration_seconds": 0.69
+      "duration_seconds": 0.68
     },
     {
       "theater_name": "SpeakEasy Stage Company",
       "url": "https://speakeasystage.com/shows/",
       "success": true,
       "shows_found": 12,
-      "timestamp": "2026-12-23T16:57:50.206972+00:00",
+      "timestamp": "2026-12-24T16:57:04.799298+00:00",
       "error_message": "",
-      "duration_seconds": 0.22
+      "duration_seconds": 0.36
     },
     {
       "theater_name": "Boston Playwrights' Theatre",
       "url": "https://www.bostonplaywrights.org",
       "success": true,
       "shows_found": 6,
-      "timestamp": "2026-12-23T16:57:50.432047+00:00",
+      "timestamp": "2026-12-24T16:57:05.159288+00:00",
       "error_message": "",
-      "duration_seconds": 1.61
+      "duration_seconds": 1.44
     },
     {
       "theater_name": "American Repertory Theater",
       "url": "https://americanrepertorytheater.org/shows-events/",
       "success": true,
       "shows_found": 1,
-      "timestamp": "2026-12-23T16:57:52.042760+00:00",
+      "timestamp": "2026-12-24T16:57:06.603525+00:00",
       "error_message": "",
-      "duration_seconds": 0.1
+      "duration_seconds": 0.81
     },
     {
       "theater_name": "Apollinaire Theatre Company",
       "url": "https://www.apollinairetheatre.com/productions/season.php",
       "success": true,
       "shows_found": 2,
-      "timestamp": "2026-12-23T16:57:52.141720+00:00",
+      "timestamp": "2026-12-24T16:57:07.412152+00:00",
       "error_message": "",
-      "duration_seconds": 0.36
+      "duration_seconds": 0.43
     },
     {
       "theater_name": "Wheelock Family Theatre",
       "url": "https://www.wheelockfamilytheatre.org/performances/now-playing/",
       "success": true,
       "shows_found": 0,
-      "timestamp": "2026-12-23T16:57:52.499900+00:00",
+      "timestamp": "2026-12-24T16:57:07.847372+00:00",
       "error_message": "",
-      "duration_seconds": 0.68
+      "duration_seconds": 0.85
     },
     {
       "theater_name": "Footlight Club",
       "url": "https://www.footlight.org/shows",
       "success": true,
       "shows_found": 4,
-      "timestamp": "2026-12-23T16:57:53.184455+00:00",
+      "timestamp": "2026-12-24T16:57:08.700772+00:00",
       "error_message": "",
-      "duration_seconds": 5.1
+      "duration_seconds": 4.92
     }
   ]
 }

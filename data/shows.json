@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:57:58.288207+00:00",
-  "total_shows": 87,
+  "generated_at": "2026-12-24T16:57:13.619140+00:00",
+  "total_shows": 85,
   "shows": [
     {
       "title": "Meet the Cartozians",
@@ -291,26 +291,6 @@
       "description": "The French Theater Project — The Wimberly Theatre, 527 Tremont St.",
       "image_url": "https://images.bostontheatrescene.com/uploads/2026/10/Maupassant-900x900-Box-Office-Image.png?resize=900%2C900&gravity",
       "ticket_url": "https://www.bostontheatrescene.com/shows-and-events/maupassant-octave-et-moi/#performance-picker"
-    },
-    {
-      "title": "Black Nativity by Langston Hughes",
-      "theater_name": "Emerson Colonial Theatre",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-20",
-      "show_url": "https://emersontheatres.org/event/black-nativity-by-langston-hughes-2026/",
-      "description": "The National Center of Afro-American Artists, Inc. presents: Black Nativity By Langston Hughes The National Center of Afro-American Artists (NCAAA) proudly presents the 56th season of Langston...",
-      "image_url": "https://emersontheatres.org/wp-content/uploads/sites/2/2026/09/2026-NCAA-Black-Nativity-BOX-OFFICE-Home-Page-700-x-510-FINAL-HR.jpg",
-      "ticket_url": ""
-    },
-    {
-      "title": "Charles Dicken’s “A Christmas Carol”",
-      "theater_name": "Emerson Colonial Theatre",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-20",
-      "show_url": "https://emersontheatres.org/event/charles-dickens-a-christmas-carol-26/",
-      "description": "Commonwealth Shakespeare Company presents Charles Dickens' \"A Christmas Carol\" Boston's New Holiday Tradition Step into the magic of Victorian England and rediscover the heart and soul of the...",
-      "image_url": "https://emersontheatres.org/wp-content/uploads/sites/2/2026/07/Emerson_700x510px.jpg",
-      "ticket_url": ""
     },
     {
       "title": "Villains, Power, and the Human Condition",
