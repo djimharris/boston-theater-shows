@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:38:32.483053+00:00",
+  "generated_at": "2027-01-01T17:51:06.024830+00:00",
   "total_shows": 85,
   "shows": [
     {
@@ -53,16 +53,6 @@
       "ticket_url": "https://www.huntingtontheatre.org/whats-on/north-by-northwest/#performance-picker"
     },
     {
-      "title": "Peter Pan Goes Wrong",
-      "theater_name": "Lyric Stage Company",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "show_url": "https://www.lyricstage.com/production/peter-pan-goes-wrong/",
-      "description": "Magic and mayhem arrive this holiday season.",
-      "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
-      "ticket_url": ""
-    },
-    {
       "title": "The Mirror Crack’d",
       "theater_name": "Lyric Stage Company",
       "start_date": "2027-02-05",
@@ -95,8 +85,8 @@
     {
       "title": "King James",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-04-01",
-      "end_date": "2026-04-01",
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-01",
       "show_url": "https://www.lyricstage.com/production/king-james/",
       "description": "Friendship can be a full-court press.",
       "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
@@ -105,8 +95,8 @@
     {
       "title": "Les Misérables",
       "theater_name": "Lyric Stage Company",
-      "start_date": "2026-05-01",
-      "end_date": "2026-05-01",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-01",
       "show_url": "https://www.lyricstage.com/production/les-miserables/",
       "description": "Forever Revolutionary.",
       "image_url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
@@ -631,6 +621,16 @@
       "description": "The 29th annual Boston Theater Marathon (BTM) returns at a new time in a new, bigger venue!",
       "image_url": "https://images.squarespace-cdn.com/content/v1/6661f6c2ef73ab43f598769b/76d0ca48-65fa-405e-b46b-7776a3a76398/BTM_target.png",
       "ticket_url": ""
+    },
+    {
+      "title": "Bowie’s 80th Double Feature",
+      "theater_name": "American Repertory Theater",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "show_url": "https://americanrepertorytheater.org/shows-events/bowies-80-double-feature/",
+      "description": "Celebrate the eightieth birthday of the immortal chameleon of rock with this cult classic double feature.",
+      "image_url": "https://assets.americanrepertorytheater.org/wp-content/uploads/2026/12/2627-LifeOnMars-Events-DoubleFeature-Web-Card-Man1.jpg?resize=16%2C10&gravity",
+      "ticket_url": "https://americanrepertorytheater.org/shows-events/bowies-80-double-feature/#book"
     },
     {
       "title": "Life on Mars",
